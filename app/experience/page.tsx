@@ -8,18 +8,17 @@ export default function Experience() {
     {
       title: "Digital Media & EMIS Officer",
       company: "Kathmandu BernHardt College",
-      period: "May 2026 – Present",
+      period: "May – Sep 2026 · Part-time",
       location: "Kathmandu, Nepal",
       logo: "/images/experience/bernhardt.png",
-      description: "Took over digital strategy for a college whose Facebook page had been in steady decline (-98% reach over the prior 4 months). Rebuilt the content approach, launched the institution's first data-driven paid ad strategy, and led a full website audit and redesign initiative — all managed solo, end-to-end.",
+      description: "Managed admissions marketing and digital systems for the college. I used paid and organic performance data to decide which formats to publish and where to spend the admissions budget.",
       achievements: [
-        "Grew Facebook reach from 308,390 views (4 months pre-tenure) to 340,764 views in a single 28-day window",
-        "Instagram views grew from 9.2K to ~180,000 across the engagement",
-        "Generated 123 paid leads across two ad campaigns at a blended cost of ~$1.53/lead",
-        "Conducted 27-point website audit and personally coded redesign mockups",
-        "Coordinated EMIS/Midas platform integration and cross-functional website fixes",
-        "Planned and executed 2 SMS outreach campaigns (920+ recipients) and 2 full-cycle Meta ad campaigns",
-        "Shifted strategy from static/multi-photo posts to Reels based on performance data"
+        "Prioritized Reels over static posts. Across the first two reporting periods, Facebook views rose from 103,848 to 324,870 and Instagram views from 9,200 to over 70,000",
+        "Managed US$794.71 in Meta ad spend from June 30 to September 22",
+        "Designed a two-stage admissions campaign that generated 51+ form leads at under US$1 each in June and July",
+        "Reached 859 students by SMS and monitored campaign performance",
+        "Identified 27 website issues, coded redesign mockups and presented them to college leadership",
+        "Coordinated MIDAS EMIS integration and website infrastructure fixes"
       ],
       technologies: ["Meta Ads Manager", "Facebook/Instagram Insights", "SMS Marketing", "Website Audit", "UX Review", "Content Strategy", "Campaign Analytics", "EMIS/CRM"]
     },
@@ -31,8 +30,12 @@ export default function Experience() {
       logo: "/images/experience/changan.jpg",
       description: "Supported Below-the-Line (BTL) marketing and brand activation initiatives for Nepal's premium EV brand. Managed large-scale events and coordinated with top influencers for brand campaigns.",
       achievements: [
+        "Supported the S05 and S07 ICA launches and compared competitor advertising and local activations",
+        "Prepared the marketing team’s first research briefs on flying cars and Unitree robots ahead of their arrival in Nepal",
+        "Wrote scripts, taglines, social posts and WhatsApp promotions, and developed AI-assisted visual concepts",
+        "Coordinated vendors and talent for video production and regional brand events",
         "Executed NADA Auto Show marketing reaching 10,000+ attendees with Deepal Flying Car promotions",
-        "Coordinated professional photoshoots with celebrities including Durgesh Thapa, Sabita Karki, and Muna Gauchan",
+        "Coordinated professional photoshoots with celebrities including Shristi Shrestha, Durgesh Thapa, Sabita Karki, and Muna Gauchan",
         "Managed national SMS marketing campaigns reaching 80,000+ recipients with 83% delivery success",
         "Organized interactive robot and robodog showcases for experiential marketing engagement"
       ],
@@ -41,20 +44,20 @@ export default function Experience() {
     {
       title: "Content and Social Media Strategist",
       company: "Happy Mountain Nepal",
-      period: "Apr 2024 – May 2025",
+      period: "Apr 2024 – May 2025 · Part-time",
       location: "Kathmandu, Nepal",
       logo: "/images/experience/happymountain.jpeg",
-      description: "Directed content strategy and social media presence for lifestyle and wellness brand, leading a team of writers and managing full website revamp.",
+      description: "Directed content strategy and social media presence for Happy Mountain Nepal, leading a team of writers and managing full website revamp.",
       achievements: [
         "Led content team producing SEO-optimized blogs, articles, and landing pages",
         "Owned social media strategy across multiple platforms",
         "Led full website revamp to improve user experience and conversion readiness",
-        "Achieved 100% SEO and brand compliance across all content"
+        "Reviewed drafts for search intent, brand voice and consistency across pages"
       ],
       technologies: ["Content Strategy", "SEO", "Social Media", "Website Design", "Team Leadership"]
     },
     {
-      title: "Mentor and Facilitator",
+      title: "Pre-Incubation Mentor & Facilitator (Internship)",
       company: "SUMS Nepal Pvt Ltd",
       period: "Sep 2024 – Dec 2024",
       location: "Kathmandu, Nepal",
@@ -63,7 +66,7 @@ export default function Experience() {
       achievements: [
         "Facilitated 5 workshops on Team Building, Design Thinking, and Business Pitching",
         "Mentored 137+ students through startup ideation to execution stages",
-        "Co-led program design with international peers for outcome-driven learning",
+        "Co-led program design with Dutch student collaborators for outcome-driven learning",
         "Researched industry-academia gaps to inform practical skill-based content"
       ],
       technologies: ["Workshop Facilitation", "Mentoring", "Design Thinking", "Entrepreneurship", "Program Design"]
@@ -71,16 +74,16 @@ export default function Experience() {
     {
       title: "Digital Marketing Manager",
       company: "Lalpurja Nepal",
-      period: "Apr 2024 – Dec 2024",
+      period: "Apr – Dec 2024 · Part-time",
       location: "Kathmandu, Nepal",
       logo: "/images/experience/lalpurja.png",
       description: "Led digital marketing initiatives for real estate brand, focusing on lead generation and social media growth through strategic content and advertising campaigns.",
       achievements: [
-        "Generated 1,000+ qualified leads for 16 properties through targeted digital campaigns",
-        "Achieved 172 hiring leads with multi-platform content strategies",
-        "Increased overall engagement by 40% with optimized content calendar",
+        "Generated 1,000+ property inquiries for 16 properties through targeted digital campaigns",
+        "Supported 172 successful hires through recruitment campaigns",
+        "Improved local SEO and Google Business Profile. Engagement and reach increased by 40%+",
         "Managed and grew social media presence for Lalpurja Nepal and Sanjay Nepal's personal brand",
-        "Supervised content team of 4, ensuring SEO compliance and brand consistency"
+        "Supervised four writers and coordinated scripts and creative direction with video editors and presenters"
       ],
       technologies: ["Lead Generation", "Social Media Marketing", "SEO", "Content Strategy", "Team Management", "Meta Ads"]
     },
@@ -92,23 +95,23 @@ export default function Experience() {
       logo: "/images/experience/zegal.png",
       description: "Led international SEO strategy across Hong Kong, Singapore, UK, Australia, and New Zealand, driving organic growth and technical optimization.",
       achievements: [
-        "Increased organic keyword coverage from 28,000 to 32,400+ through competitive mapping",
+        "Increased organic keyword coverage from 28,000 to 32,400+ through competitive mapping, keyword clustering and content-gap analysis",
         "Built 6,730+ high-quality backlinks, increasing domain rating from 54 to 60",
-        "Improved site health from 80% to 99% through technical SEO initiatives",
+        "Improved site health from 80% to 99% by auditing crawlability and Core Web Vitals with Screaming Frog, Ahrefs, Lighthouse and PageSpeed Insights",
         "Grew monthly organic traffic from 13,000 to 18,900 visitors",
-        "Led SEO strategy adaptation for 5 international markets"
+        "Managed Google Business Profile listings across markets"
       ],
       technologies: ["International SEO", "Technical SEO", "Ahrefs", "SEMrush", "Google Search Console", "Backlink Building"]
     },
     {
       title: "Social Media Strategist",
-      company: "COER University",
+      company: "College of Engineering Roorkee (Self-employed)",
       period: "Oct 2021 – Jan 2024",
       location: "Roorkee, India",
       logo: "/images/experience/coer.jpg",
       description: "Managed and grew social media presence for educational institution, executing growth campaigns and high-profile collaborations.",
       achievements: [
-        "Increased Instagram and Facebook followers by 60% within 6 months",
+        "Increased Instagram and Facebook followers by 60%+ within six months, reaching 4,100+ on Instagram and 15,000+ on Facebook for the college",
         "Built COER University social presence from scratch to 17k Facebook and 7k Instagram followers",
         "Secured collaborations with celebrities including Akshay Kumar, Sherley Setia, and Kumar Vishwas",
         "Managed social media for major college events and celebrity appearances"
@@ -122,20 +125,20 @@ export default function Experience() {
     {
       title: "Deepal Marketing Campaign",
       company: "CHANGAN Deepal",
-      period: "2024 – 2025",
+      period: "Jul – Sep 2025",
       location: "Kathmandu, Nepal",
       logo: "/images/experience/changan.jpg",
-      description: "Led comprehensive marketing campaigns for Nepal's premium EV brand, including national SMS marketing, event activation, and creative direction for celebrity photoshoots.",
+      description: "Supported marketing campaigns for Nepal's premium EV brand, including national SMS marketing, event activation, and creative direction for celebrity photoshoots.",
       achievements: [
         "Executed national SMS campaign reaching 80,000+ recipients with 83% delivery rate",
         "Coordinated on-ground activation for 10,000+ attendees at NADA Auto Show",
-        "Managed two full product launch events at Soaltee Hotel",
+        "Supported two product launch events at Soaltee Hotel",
         "Creative direction for photoshoots with top celebrities including Shristi Shrestha, Durgesh Thapa, Sabita Karki, and Muna Gauchan"
       ],
       technologies: ["Brand Activation", "Event Management", "Influencer Coordination", "SMS Marketing"]
     },
     {
-      title: "SOMTU Digital Media",
+      title: "SOMTU Digital Media Lead",
       company: "School of Management, Tribhuvan University",
       period: "2024 – 2026",
       location: "Kathmandu, Nepal",
@@ -151,16 +154,16 @@ export default function Experience() {
       technologies: ["Social Media Growth", "Brand Strategy", "Content Creation", "Partnerships"]
     },
     {
-      title: "SOMTU VMAG",
+      title: "SOMTU VMAG · Coordinator & Advisor",
       company: "Video Magazine - SOMTU",
-      period: "2024 – Present",
+      period: "Dec 2024 – Present",
       location: "Kathmandu, Nepal",
       logo: "/images/experience/vmag2.jpg",
       description: "Led video magazine initiatives and social media growth for university publication, setting new engagement records.",
       achievements: [
         "Grew social media followers from 136 to 640 organically in 2 months",
         "Achieved record 5.5k video views in 24 hours (from 150 baseline)",
-        "Led 24+ member team across multiple departments",
+        "Led 24 volunteers across six departments, directed event coverage and moved into an advisory role in February 2026",
         "Selected in Top 25 teams for National Ads Competition"
       ],
       technologies: ["Video Production", "Team Leadership", "Social Media Growth", "Content Strategy"]
@@ -168,14 +171,14 @@ export default function Experience() {
     {
       title: "Bernhardt Digital Strategy",
       company: "Kathmandu BernHardt College",
-      period: "2025 – 2026",
+      period: "May – Sep 2026",
       location: "Kathmandu, Nepal",
       logo: "/images/experience/bernhardt.png",
       description: "Managed complete digital strategy and lead generation efforts for leading educational institution.",
       achievements: [
-        "Grew Facebook views by 264% in two months",
+        "Grew Facebook views from 103,848 to 324,870 in two months",
         "Instagram views from 9.2K to 70K+ in two months",
-        "Generated 89+ qualified admissions leads at ~$1.01/lead (60% below benchmark)",
+        "Generated 51+ form leads at under US$1 each in June and July",
         "Led full website audit with 27 prioritized issues"
       ],
       technologies: ["Paid Ads", "Social Media", "Lead Generation", "Analytics"]
@@ -201,10 +204,10 @@ export default function Experience() {
     {
       degree: "MBA in Marketing",
       school: "School of Management, Tribhuvan University",
-      period: "2024 – Running",
+      period: "Feb 2024 – Jul 2026",
       location: "Kathmandu, Nepal",
       logo: "/images/experience/somtu.png",
-      description: "Pursuing Master of Business Administration with specialization in Marketing, combining theoretical knowledge with practical digital marketing experience."
+      description: "Specialized in marketing while leading digital media projects for SOMTU and its student video magazine."
     },
     {
       degree: "B.Tech in Computer Science Engineering",
@@ -252,7 +255,7 @@ export default function Experience() {
           </div>
           <div className="text-center p-4 md:p-6 bg-navy-light/50 rounded-2xl border border-white/8 hover:border-white/20 transition-all duration-300">
             <div className="text-xl md:text-2xl font-bold text-purple-400">1K+</div>
-            <div className="text-xs md:text-sm text-gray-400">Leads Generated</div>
+            <div className="text-xs md:text-sm text-gray-400">Property Inquiries</div>
           </div>
           <div className="text-center p-4 md:p-6 bg-navy-light/50 rounded-2xl border border-white/8 hover:border-white/20 transition-all duration-300">
             <div className="text-xl md:text-2xl font-bold text-orange-400">10K+</div>

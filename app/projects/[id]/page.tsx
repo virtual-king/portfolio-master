@@ -214,19 +214,19 @@ function getProjectById(id: string) {
       id: 'lalpurja-nepal',
       title: 'Lalpurja Nepal',
       subtitle: 'Digital Growth',
-      desc: 'Generated 1,172+ qualified leads (1,000+ property inquiries, 172 hires) through targeted paid and organic campaigns.',
+      desc: 'Generated 1,000+ property inquiries and supported 172 hires through targeted paid and organic campaigns.',
       tags: ['Lead Generation', 'Content Strategy', 'Paid Ads', 'Social Media'],
       accent: '#8b5cf6',
       logo: '/images/projects/lalpurja.png',
       heroImage: '/images/projects/lalpurja.png',
       stats: [
-        { label: 'Qualified Leads', value: '1,172+' },
+        { label: 'Property Inquiries', value: '1,000+' },
         { label: 'Engagement Growth', value: '40%' },
         { label: 'Team Size', value: '4' },
         { label: 'Lead Types', value: '2' },
       ],
       achievements: [
-        'Generated 1,172+ qualified leads (1,000+ property inquiries, 172 hires)',
+        'Generated 1,000+ property inquiries and supported 172 hires',
         'Grew social media engagement and reach by 40%',
         'Led and mentored a 4-person content team',
         'Multi-platform content strategy implementation',
@@ -239,14 +239,14 @@ function getProjectById(id: string) {
         
         <h2>Strategy</h2>
         <ul>
-          <li><strong>Lead Generation:</strong> Generated 1,172+ qualified leads (1,000+ property inquiries, 172 hires) through targeted paid and organic campaigns.</li>
+          <li><strong>Lead Generation:</strong> Generated 1,000+ property inquiries and supported 172 hires through targeted paid and organic campaigns.</li>
           <li><strong>Content Strategy:</strong> Built and managed a performance-driven, multi-platform content calendar that grew social media engagement and reach by 40%.</li>
           <li><strong>Team Leadership:</strong> Led and mentored a 4-person content team, establishing editorial workflows that achieved 100% SEO and brand compliance.</li>
         </ul>
         
         <h2>Results</h2>
         <ul>
-          <li>1,172+ qualified leads generated</li>
+          <li>1,000+ property inquiries</li>
           <li>40% increase in engagement and reach</li>
           <li>100% SEO and brand compliance across all content</li>
           <li>Scalable content workflows established</li>
@@ -304,21 +304,21 @@ function getProjectById(id: string) {
       id: 'bernhardt-college',
       title: 'Bernhardt',
       subtitle: 'Digital Strategy',
-      desc: 'Grew Facebook views 264% and Instagram views from 9.2K to 70K+ in two months. Generated 89+ leads at ~$1.01/lead.',
+      desc: 'Grew Facebook views from 103,848 to 324,870 and Instagram views from 9.2K to 70K+ across the first two reporting periods. Generated 51+ form leads at under US$1 each in June and July.',
       tags: ['Paid Ads', 'Social Media', 'Lead Generation', 'Analytics'],
       accent: '#ef4444',
       logo: '/images/projects/deepl.png',
       heroImage: '/images/projects/bernhardt.png',
       stats: [
-        { label: 'Facebook Views', value: '264%' },
+        { label: 'Facebook Views', value: '324,870' },
         { label: 'Instagram Views', value: '9.2K→70K+' },
-        { label: 'Cost Per Lead', value: '$1.01' },
-        { label: 'Leads Generated', value: '89+' },
+        { label: 'Cost Per Lead', value: 'Under US$1' },
+        { label: 'Leads Generated', value: '51+' },
       ],
       achievements: [
-        'Grew Facebook views by 264%',
+        'Grew Facebook views from 103,848 to 324,870',
         'Instagram views from 9.2K to 70K+ in two months',
-        'Generated 89+ qualified admissions leads at ~$1.01/lead (60% below benchmark)',
+        'Generated 51+ form leads at under US$1 each in June and July',
         'Led full website audit with 27 prioritized issues',
         'Presented coded redesign mockups to college leadership',
       ],
@@ -332,17 +332,17 @@ function getProjectById(id: string) {
         
         <h2>Strategy</h2>
         <ul>
-          <li><strong>Social Media Growth:</strong> Planned and executed organic + paid social strategy across Facebook, Instagram, and LinkedIn, growing Facebook views 264% and Instagram views from 9.2K to 70K+ within two months.</li>
-          <li><strong>Lead Generation:</strong> Designed, launched, and optimized Meta ad campaigns and SMS outreach, generating 89+ qualified admissions leads at a blended cost of ~$1.01/lead (60% below industry benchmark).</li>
+          <li><strong>Social Media Growth:</strong> Planned and executed organic + paid social strategy across Facebook, Instagram, and LinkedIn, growing Facebook views from 103,848 to 324,870 and Instagram views from 9.2K to 70K+ across the first two reporting periods.</li>
+          <li><strong>Lead Generation:</strong> Designed, launched, and optimized a two-stage Meta campaign, generating 51+ form leads at under US$1 each in June and July.</li>
           <li><strong>Website Audit:</strong> Led a full website audit (27 prioritized issues) and presented coded redesign mockups to college leadership.</li>
           <li><strong>EMIS Management:</strong> Administered the college's EMIS platform, including MIDAS integration, alongside IT support and cross-departmental coordination.</li>
         </ul>
         
         <h2>Results</h2>
         <ul>
-          <li>264% Facebook view growth</li>
+          <li>324,870 Facebook views</li>
           <li>70K+ Instagram views</li>
-          <li>89+ leads at ~$1.01/lead</li>
+          <li>51+ form leads at under US$1 each in June and July</li>
           <li>27 issues identified and fixed in website audit</li>
         </ul>
       `,

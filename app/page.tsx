@@ -80,7 +80,7 @@ const services = [
     icon: 'ri-megaphone-line',
     color: 'from-emerald-500 to-teal-500',
     glow: 'rgba(16,185,129,0.35)',
-    title: 'Paid & Lifestyle Marketing',
+    title: 'Performance & Direct Marketing',
     desc: 'Multi-channel campaigns including Google Ads, Meta Ads, SMS/email, and lead generation with measurable ROI.',
     features: ['PPC Marketing', 'Email & SMS Campaigns', 'Conversion Optimization'],
   },
@@ -101,7 +101,7 @@ const projects = [
   },
   {
     title: 'Lalpurja Nepal Digital Growth',
-    desc: 'Generated 1,172+ qualified leads through targeted campaigns. Grew social media engagement by 40%.',
+    desc: 'Generated 1,000+ property inquiries through targeted campaigns. Grew social media engagement by 40%.',
     tags: ['Lead Generation', 'Content Strategy', 'Paid Ads'],
     accent: '#8b5cf6',
   },
@@ -131,7 +131,7 @@ const blogPosts = [
 const stats = [
   { value: 45, suffix: '%', label: 'Organic Traffic Growth' },
   { value: 6730, suffix: '+', label: 'Backlinks Added' },
-  { value: 1300, suffix: '+', label: 'Leads Generated' }, // Increased from 1172 to 1300+
+  { value: 1000, suffix: '+', label: 'Property Inquiries' },
   { value: 4, suffix: '+', label: 'Years Experience' },
 ];
 
@@ -149,7 +149,7 @@ export default function Home() {
       {/* ══════════════════════════════════════════
           HERO SECTION
       ══════════════════════════════════════════ */}
-      <section className="relative min-h-screen flex items-center px-4 sm:px-6 lg:px-8 overflow-hidden">
+      <section className="relative min-h-screen pt-28 pb-24 flex items-center px-4 sm:px-6 lg:px-8 overflow-hidden">
 
         {/* Background blobs */}
         <div
@@ -188,7 +188,7 @@ export default function Home() {
                     <i className="ri-arrow-right-line ml-2" />
                   </Button>
                 </Link>
-                <a href="/Dipendra_Bhatta_Resume_August.pdf" download>
+                <a href="/Dipendra_Bhatta_Resume.pdf" download>
                   <Button variant="outline" size="lg" className="border-white/20 text-white hover:bg-white/5">
                     Download CV
                     <i className="ri-download-line ml-2" />
@@ -218,44 +218,19 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Right - Profile Image with Rings - No Particles */}
-            <div className="relative flex justify-center lg:justify-end">
-              <div className="relative w-80 h-80 lg:w-[450px] lg:h-[450px]">
-                
-                {/* Background glow */}
-                <div className="absolute inset-0 rounded-full bg-blue-500/5 blur-2xl animate-pulse-soft" />
-                
-                {/* Rotating Outer Ring - Clockwise */}
-                <div className="absolute inset-2 rounded-full border border-blue-500/15 animate-spin-slow pointer-events-none" />
-                
-                {/* Rotating Inner Ring - Counter-Clockwise */}
-                <div className="absolute inset-8 rounded-full border border-blue-400/10 animate-spin-slow-reverse pointer-events-none" />
-
-                {/* Medium Ring - Clockwise */}
-                <div className="absolute inset-4 rounded-full border border-blue-500/5 animate-spin-slow pointer-events-none" style={{ animationDuration: '35s' }} />
-
-                {/* Profile Image */}
-                <div className="absolute inset-10 flex items-center justify-center">
-                  <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-blue-500/30 shadow-2xl shadow-blue-900/50 bg-navy-light/50">
-                    <img
-                      src="/images/dipendra_bhatta_digital_marketing_Specialist.jpeg"
-                      alt="Dipendra Bhatta - Digital Marketing Specialist"
-                      className="w-full h-full object-cover"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-blue-900/20 via-transparent to-transparent" />
-                    
-                    {/* Inner glow */}
-                    <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-transparent" />
-                  </div>
-                </div>
-
-                {/* Title below image */}
-                <div className="absolute -bottom-14 left-1/2 -translate-x-1/2 text-center whitespace-nowrap">
-                  <p className="text-xs text-gray-400 tracking-wider">Digital Marketing Specialist</p>
+            <figure className="group mx-auto w-full max-w-[450px]">
+              <div className="relative aspect-square">
+                <div className="absolute inset-x-[7%] bottom-0 aspect-square rounded-full bg-gradient-to-br from-cyan-300 via-blue-500 to-indigo-900 ring-1 ring-blue-300/50 shadow-[0_0_70px_rgba(37,99,235,0.35)]" />
+                <div className="absolute inset-x-[7%] inset-y-0 overflow-hidden rounded-b-[50%_43%]">
+                  <img
+                    src="/images/dipendra.png"
+                    alt="Dipendra Bhatta"
+                    className="absolute bottom-0 left-1/2 w-[130%] max-w-none -translate-x-1/2 origin-bottom drop-shadow-xl motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.025]"
+                  />
                 </div>
               </div>
-            </div>
-
+              <figcaption className="mt-6 text-center text-sm tracking-wide text-gray-400">Digital Marketing Specialist</figcaption>
+            </figure>
           </div>
         </div>
 
