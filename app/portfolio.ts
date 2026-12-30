@@ -4,7 +4,8 @@ export const identity = {
   years: "4+ years",
   mba: "July 2026",
   email: "akashbhatta014@gmail.com",
-  resume: "/Dipendra_Bhatta_Resume.pdf",
+  resume: "/Dipendra_Bhatta_Data_Driven_Digital_Marketing_Resume.pdf",
+  portrait: encodeURI("/Black-suited portrait cutout.png"),
   profiles: {
     LinkedIn: "https://www.linkedin.com/in/dipendra-bhatta-/",
     Medium: "https://medium.com/@dipendrabhattadigitalmarketing",
@@ -13,6 +14,25 @@ export const identity = {
   },
 };
 export const totals = { inquiries: "1,000+", backlinks: "6,730+" } as const;
+const recruitment = { leads: 172, hires: 100 };
+const conversion = ((100 * recruitment.hires) / recruitment.leads).toFixed(1);
+const hiringResult =
+  recruitment.leads +
+  " recruitment leads resulted in " +
+  recruitment.hires +
+  " successful hires, a lead-to-hire conversion rate of approximately " +
+  conversion +
+  "%.";
+export const admissions = {
+  total: "80 total leads at a blended cost of US$1.01 per lead over two months",
+  form: "51 tracked Meta form leads at US$0.96 per lead in July 2026",
+  calls: "76 calls at US$0.42 per call",
+  sms: "SMS outreach to 859 students",
+  audit:
+    "I identified and prioritized 27 website issues and presented coded redesign mockups to management.",
+  infrastructure:
+    "Separately, I completed the infrastructure migration, improved email deliverability and coordinated MIDAS EMIS integration.",
+};
 export const markets = [
   "Hong Kong",
   "Singapore",
@@ -49,7 +69,11 @@ export const studies = {
     role: "SEO Executive · Remote, Hong Kong",
     logo: "zegal.png",
     overview:
-      "I led search optimization across five markets, working with international colleagues to match legal content to local search intent.",
+      "I led international SEO for Zegal’s legal document library across " +
+      markets.slice(0, -1).join(", ") +
+      " and " +
+      markets.at(-1) +
+      ".",
     challenge:
       "A single English-language page can attract visitors from several countries even when the document they need depends on local law.",
     research:
@@ -58,8 +82,8 @@ export const studies = {
       "I separated technical work that could benefit the whole site from editorial decisions that required a market-specific brief.",
     work: [
       "Reviewed crawl reports alongside Lighthouse and PageSpeed Insights diagnostics to prioritize technical fixes.",
-      "Grouped queries by intent and compared competing pages before agreeing on content priorities with international colleagues.",
-      "Built links to improve discovery and managed Google Business Profile listings.",
+      "Mapped keywords to legal document types and compared competing pages in each country. I worked with international colleagues to decide which pages needed local examples or revised copy.",
+      "Planned backlink acquisition alongside on-page optimization, tracked referring links and Domain Rating, and maintained Google Business Profile listings.",
     ],
     tools: [
       "Ahrefs",
@@ -89,18 +113,18 @@ export const studies = {
     role: "Digital Media & EMIS Officer · Part-time",
     logo: "bernhardt.png",
     overview:
-      "I managed organic content, paid admissions campaigns and coordination between the marketing and website teams.",
+      "I managed admissions marketing across Meta, organic social media and SMS. I compared Facebook and Instagram performance by format and shifted production toward Reels.",
     challenge:
       "The college needed to understand which content attracted attention and what it cost to turn that attention into an admissions inquiry.",
     research:
-      "I compared Facebook and Instagram formats across the first two reporting periods. Reels stood out against single images and multi-photo posts. A separate website audit identified 27 issues.",
+      "I reviewed the first two reporting periods to compare Reels with single images and multi-photo posts. I also audited the college website to identify where the admissions experience could improve.",
     strategy:
       "I prioritized Reels for discovery and designed a two-stage Meta campaign with a lead form for interested students. I tracked form submissions separately from video views.",
     work: [
-      "Photographed campus events, produced digital magazine content and shifted the social calendar toward short video.",
-      "Managed US$794.71 in Meta spend from June 30 to September 22 and ran SMS outreach to 859 students. The July form campaign represents only part of that spend.",
-      "Coordinated MIDAS EMIS integration and technical work on DNS, server configuration and email deliverability.",
-      "Coded redesign mockups and presented recommendations to leadership. The mockups were proposals. The audit count records issues identified, with no confirmed total for fixes.",
+      "Designed a two-stage Meta admissions campaign. I evaluated lead-form submissions separately from the reach of organic posts.",
+      "Photographed campus events and produced content for the college’s digital magazine.",
+      admissions.audit,
+      admissions.infrastructure,
     ],
     tools: [
       "Meta Ads Manager",
@@ -110,14 +134,16 @@ export const studies = {
       "MIDAS EMIS",
     ],
     results: [
-      "51 tracked Meta leads at US$0.96 per lead · July 2026 lead form only",
+      admissions.total + ", including " + admissions.form,
+      admissions.calls + " (reported separately from leads)",
+      admissions.sms,
     ],
     comparisons: [
       ["Facebook views", 103848, 324870, ""],
       ["Instagram views", 9200, 70000, "+"],
     ],
     learning:
-      "Campaign cost per lead needs a matching spend window and conversion definition. Dividing the whole admissions budget by the July form count would misstate the cost.",
+      "I compare the cost of a form submission with the overall cost per lead to see how each stage performed. Calls are a separate measure of interest, since a caller may also have submitted a form.",
     related: ["lalpurja-nepal", "somtu-digital-media"],
   },
   "changan-deepal": {
@@ -133,10 +159,11 @@ export const studies = {
     challenge:
       "The team had to explain unfamiliar technology in a short live demonstration and carry the same message into mobile promotions.",
     research:
-      "I prepared research briefs on flying cars and Unitree robots before their arrival in Nepal and compared competitors’ mass media (ATL) and direct activation (BTL) campaigns.",
+      "I looked at how competitors introduced a vehicle through mass advertising (ATL) and how they demonstrated it in person (BTL). The practical question was which features a visitor could understand in a short demonstration.",
     strategy:
       "I used the research to inform event demonstrations, short scripts and creative concepts for the regional campaign.",
     work: [
+      "Compared competing brands’ advertising and live promotions. I prepared briefs on flying cars and Unitree robots before their arrival in Nepal.",
       "Supported launch logistics at Soaltee Hotel and coordinated NADA demonstrations, including interactive robot and robotic dog showcases.",
       "Worked with photographer Anjil Maskey on production coordination. Shoots featured Shristi Shrestha, Durgesh Thapa, Sabita Karki and Muna Gauchan. I helped align vendors, talent and creative direction.",
       "Developed AI-assisted visual concepts, taglines and scripts. Prepared WhatsApp promotions and monitored national SMS delivery.",
@@ -172,7 +199,7 @@ export const studies = {
     strategy:
       "I gave listings, recruitment posts and executive content separate editorial priorities and calls to action.",
     work: [
-      "Planned property campaigns across paid social and organic posts.",
+      "Planned paid and organic campaigns for property listings. I ran separate recruitment promotions with application-focused copy so the team could distinguish applicants from buyers.",
       "Led four content writers and coordinated scripts, presenters and video editors through production.",
       "Managed local SEO, Google Business Profile and the social calendar for both the company and Sanjay Nepal.",
     ],
@@ -184,7 +211,7 @@ export const studies = {
     ],
     results: [
       totals.inquiries + " property inquiries across 16 properties",
-      "172 successful hires supported by separate recruitment campaigns",
+      hiringResult,
       "40%+ increase in engagement and reach",
     ],
     learning:
@@ -200,7 +227,7 @@ export const studies = {
     role: "Content & Social Media Strategist · Part-time",
     logo: "happymountain.jpeg",
     overview:
-      "I directed writers, managed social channels and led the redesign of the website’s structure, design and content.",
+      "I led SEO content strategy for a travel and tourism company. I managed writers and social publishing, then coordinated the website redesign around the questions travelers ask before making an inquiry.",
     challenge:
       "A visitor researching a destination and one ready to inquire need different levels of detail.",
     research:
@@ -208,7 +235,7 @@ export const studies = {
     strategy:
       "I organized editorial work by the question each page needed to answer, connecting discovery content to relevant landing pages.",
     work: [
-      "Briefed writers on topics and reviewed drafts for search intent, clarity and consistent voice.",
+      "Prepared briefs for destination articles, blogs and landing pages. I reviewed each draft for search intent, clarity and consistency with the rest of the site.",
       "Adapted topics for social channels and coordinated the publishing calendar.",
       "Reworked page structure and copy alongside the visual redesign to make inquiry paths easier to follow.",
     ],
@@ -236,7 +263,7 @@ export const studies = {
     role: "Digital Media Lead · School of Management, Tribhuvan University",
     logo: "somtu.png",
     overview:
-      "I expanded the school’s digital presence and supported the launch of the Postgraduate Diploma in Sustainable Business Management.",
+      "I led institutional digital media at Tribhuvan University’s School of Management and helped promote the Postgraduate Diploma in Sustainable Business Management (PGDSBM).",
     challenge:
       "The school had a Facebook audience but needed official channels for students, prospective applicants and professional partners.",
     research:
@@ -245,7 +272,7 @@ export const studies = {
       "I used Instagram for campus stories, LinkedIn for professional announcements and campus displays for timely event information.",
     work: [
       "Established official Instagram and LinkedIn accounts.",
-      "Coordinated program launch communications with the University of Barcelona, professors and executive stakeholders.",
+      "Worked with the University of Barcelona, faculty and school leadership to coordinate PGDSBM launch communications for prospective students.",
       "Designed institutional promotions and turned unused TV screens into a campus media channel.",
     ],
     tools: ["Instagram", "LinkedIn", "Facebook", "Campus displays"],
@@ -272,9 +299,9 @@ export const studies = {
     strategy:
       "I organized the team around clear responsibilities for planning, event coverage, editing and publication.",
     work: [
-      "Led 24 members across six departments and coordinated creative direction and production handoffs.",
+      "Led 24 volunteers across six departments. I coordinated story assignments, creative direction, editing and publication.",
       "Directed campus event coverage and managed editorial review.",
-      "Led the National Ads Competition entry and transitioned day-to-day coordination to the next team.",
+      "Led the National Ads Competition entry. After handing daily production to the next team, I stayed on to advise the coordinators on editorial planning and team responsibilities.",
     ],
     tools: ["Editorial planning", "Video production", "Social analytics"],
     results: ["Top 25 · National Ads Competition"],
@@ -288,7 +315,7 @@ export const studies = {
   },
   "sums-nepal": {
     company: "SUMS Nepal",
-    title: "From a startup idea to a first pitch",
+    title: "Entrepreneurship Mentoring and Pre-Incubation Program",
     category: "Leadership",
     industry: "Entrepreneurship education",
     period: "Sep – Dec 2024",
@@ -303,9 +330,9 @@ export const studies = {
     strategy:
       "We sequenced workshops so teams could move from identifying a problem to collecting evidence, executing an idea and presenting it.",
     work: [
-      "Facilitated team building and design thinking exercises.",
-      "Guided teams through idea validation, sampling and data collection.",
-      "Mentored students through execution and helped them turn their findings into business pitches.",
+      "Used research on gaps between coursework and industry expectations to design team building and design thinking exercises. Students started by agreeing on a customer problem.",
+      "Coached teams on idea validation, including how to choose a sample, collect feedback and decide whether the evidence supported their original assumption.",
+      "Helped students turn findings into an execution plan and practice explaining the evidence behind their business pitch.",
     ],
     tools: ["Design thinking", "Sampling", "Idea validation", "Pitch review"],
     results: ["137+ students mentored across five workshops"],
@@ -315,7 +342,7 @@ export const studies = {
   },
   coer: {
     company: "College of Engineering Roorkee",
-    title: "Growing college and university social channels",
+    title: "Institutional Social Media Growth and Education Marketing",
     category: "Creative",
     industry: "Higher education in India",
     period: "Oct 2021 – Jan 2024",
@@ -330,8 +357,8 @@ export const studies = {
     strategy:
       "I used campus events and high-profile guest appearances as opportunities to connect prospective students with campus life.",
     work: [
-      "Planned event promotions and coordinated social coverage around guest appearances.",
-      "Built the university’s channels from launch and managed publishing for both institutions.",
+      "Planned event promotions and coordinated social media coverage for campus events featuring celebrity guests. My role focused on digital promotion and coverage.",
+      "Established COER University’s Facebook and Instagram channels. I managed publishing for the college and university and tracked the two audiences separately.",
     ],
     tools: ["Facebook", "Instagram", "Event promotion", "Audience reporting"],
     results: [
@@ -361,6 +388,8 @@ export const number = (n: number) => n.toLocaleString("en-US");
 export const growth = (start: number, end: number) =>
   Math.round((end / start - 1) * 100);
 export function highlight(id: Id) {
+  if (id === "bernhardt-college") return admissions.total;
+  if (id === "lalpurja-nepal") return conversion + "% lead-to-hire conversion";
   const s: Study = studies[id];
   if (!s.comparisons) return s.results[0];
   const [name, start, end] = s.comparisons[0];
@@ -368,48 +397,52 @@ export function highlight(id: Id) {
 }
 export const capabilities: [string, string, Id][] = [
   [
-    "Performance marketing & lead generation",
-    "Plan paid campaigns around a defined conversion and calculate cost per lead for the same reporting period.",
-    "bernhardt-college",
-  ],
-  [
-    "International & technical SEO",
-    "Group keywords by country, audit crawlability and review Core Web Vitals before setting editorial priorities.",
+    "International and Technical SEO",
+    "At Zegal, I grouped keywords by market and compared competing legal pages. I used crawl reports and Core Web Vitals to prioritize technical work.",
     "zegal-seo",
   ],
   [
-    "Marketing analytics & reporting",
-    "Separate property inquiries from recruitment outcomes so teams can follow up with the right audience.",
-    "lalpurja-nepal",
-  ],
-  [
-    "Content strategy & brand development",
-    "Turn audience questions into briefs for writers and review the path from a blog post to an inquiry.",
-    "happy-mountain",
-  ],
-  [
-    "Marketing technology & automation",
-    "Coordinate student information systems, SMS outreach and email delivery checks with technical teams.",
+    "Performance Marketing and Lead Generation",
+    "My two-stage admissions campaign generated " +
+      admissions.total +
+      ", including " +
+      admissions.form +
+      ". I tracked calls separately: " +
+      admissions.calls +
+      ". I also coordinated " +
+      admissions.sms +
+      ".",
     "bernhardt-college",
   ],
   [
-    "AI-assisted marketing workflows",
-    "Use research and scripts to develop visual concepts for campaign shoots. Other creative work includes promotional flyers and short videos made with Veo 3.",
-    "changan-deepal",
+    "Marketing Analytics and Reporting",
+    "I tracked applications separately from property inquiries at Lalpurja. " +
+      hiringResult,
+    "lalpurja-nepal",
   ],
   [
-    "Creative direction & experiential marketing",
-    "Translate product research into scripts, photoshoot briefs and live demonstrations.",
-    "changan-deepal",
-  ],
-  [
-    "Team leadership & stakeholder management",
-    "Coordinate event coverage and editorial handoffs across student production teams.",
-    "somtu-vmag",
-  ],
-  [
-    "Website optimization & user experience",
-    "Review navigation and content together, then redesign the route from discovery to an inquiry.",
+    "Content Strategy and Editorial Management",
+    "I briefed travel writers on search intent, edited destination content and connected articles to the pages travelers needed before making an inquiry.",
     "happy-mountain",
+  ],
+  [
+    "Brand Activation and Integrated Marketing",
+    "I turned vehicle research into demonstration briefs and coordinated photoshoots, SMS and WhatsApp promotions around Deepal’s launches.",
+    "changan-deepal",
+  ],
+  [
+    "Marketing Technology and CRM",
+    admissions.audit + " " + admissions.infrastructure,
+    "bernhardt-college",
+  ],
+  [
+    "AI-Assisted Marketing and Automation",
+    "For Deepal, I used AI to draft visual concepts from campaign research. I review generated options against the product brief before sharing them with the production team.",
+    "changan-deepal",
+  ],
+  [
+    "Team Leadership and Project Management",
+    "At SOMTU VMAG, I coordinated volunteer assignments from event coverage through editing and publication, then handed daily operations to the next team.",
+    "somtu-vmag",
   ],
 ];

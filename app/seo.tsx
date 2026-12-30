@@ -16,7 +16,7 @@ export function meta(
   path: string,
   label: string,
   description: string,
-  image = "/images/dipendra.png",
+  image = me.portrait,
 ): Metadata {
   const title = label + " | " + me.name;
   return {
@@ -59,7 +59,7 @@ export const entities = [
     name: me.name,
     url: host + "/",
     jobTitle: me.role,
-    image: host + "/images/dipendra.png",
+    image: host + me.portrait,
     sameAs: Object.values(me.profiles),
     alumniOf: ["Tribhuvan University", "College of Engineering Roorkee"].map(
       (name) => ({ "@type": "CollegeOrUniversity", name }),

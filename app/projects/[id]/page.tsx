@@ -1,3 +1,4 @@
+import Evidence from "@/components/Evidence";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
@@ -32,6 +33,15 @@ export async function generateMetadata({ params }: Props) {
     "/images/experience/" + s.logo,
   );
 }
+const evidence: Partial<Record<Id, string>> = {
+  "zegal-seo": "Zegal search performance reports",
+  "bernhardt-college": "Admissions campaign reports and website mockups",
+  "lalpurja-nepal": "Property and recruitment campaign reports",
+  "happy-mountain": "Website redesign comparison",
+  "somtu-digital-media": "Campus media and program promotions",
+  "sums-nepal": "Entrepreneurship workshop photographs",
+  coer: "Campus event photographs",
+};
 function Gallery() {
   return (
     <section id="gallery">
@@ -183,6 +193,7 @@ export default async function Detail({ params }: Props) {
             <p>{s.tools.join(" · ")}</p>
           </section>
           <Results study={s} />
+          {evidence[id] && <Evidence slug={id} label={evidence[id]!} />}
           {id === "somtu-vmag" && (
             <figure>
               <Image

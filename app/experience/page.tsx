@@ -10,8 +10,9 @@ export default function Experience() {
   return (
     <div className="wrap">
       <Intro label="Professional timeline" title="Experience">
-        {me.years} in digital marketing, including overlapping part-time roles,
-        internships and voluntary leadership.
+        I have {me.years} of experience in international SEO, performance
+        marketing and creative production. Alongside my professional roles, I
+        mentored student founders and led university media teams.
       </Intro>
       <section>
         <h2>Work and leadership</h2>

@@ -11,8 +11,9 @@ export default function Projects() {
   return (
     <div className="wrap">
       <Intro label="Portfolio" title="Case studies">
-        Explore my role, the decisions behind each campaign and the results I
-        could measure.
+        I describe the decisions I made and the work I handled in each project.
+        Traffic, audience growth and campaign results reflect the work of the
+        wider team during the periods shown.
       </Intro>
       <nav className="actions" aria-label="Project categories">
         {categories.map((c) => (

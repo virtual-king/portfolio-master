@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import {
+  admissions,
   Id,
   identity as me,
   studies,
@@ -41,7 +42,7 @@ export function Portrait() {
   return (
     <div className="portrait">
       <Image
-        src="/images/dipendra.png"
+        src={me.portrait}
         width={1280}
         height={1254}
         priority
@@ -124,6 +125,11 @@ export function Career({ list, full = false }: { list: Id[]; full?: boolean }) {
               <span className="label">{s.period}</span>
               <h3>{s.company}</h3>
               <p>{s.role}</p>
+              {!full && id === "bernhardt-college" && (
+                <p>
+                  {admissions.audit} {admissions.infrastructure}
+                </p>
+              )}
               {full && (
                 <>
                   <p>{s.overview}</p>
@@ -132,7 +138,17 @@ export function Career({ list, full = false }: { list: Id[]; full?: boolean }) {
                       <li key={line}>{line}</li>
                     ))}
                   </ul>
-                  <strong>{highlight(id)}</strong>
+                  {id === "bernhardt-college" || id === "lalpurja-nepal" ? (
+                    <ul>
+                      {s.results.map((result) => (
+                        <li key={result}>
+                          <strong>{result}</strong>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <strong>{highlight(id)}</strong>
+                  )}
                 </>
               )}
             </div>

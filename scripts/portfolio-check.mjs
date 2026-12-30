@@ -66,7 +66,8 @@ const redirect = await get("/blog");
 assert.equal(redirect.status, 308);
 assert.equal(redirect.headers.get("location"), "/insights");
 assert.equal((await get("/projects/invalid")).status, 404);
-const pdf = "/Dipendra_Bhatta_Resume.pdf";
+const pdf = "/Dipendra_Bhatta_Data_Driven_Digital_Marketing_Resume.pdf";
+assert(targets.has(pdf));
 assert.deepEqual(
   Buffer.from(await (await get(pdf)).arrayBuffer()),
   await readFile("public" + pdf),

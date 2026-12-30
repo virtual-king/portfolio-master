@@ -22,8 +22,8 @@ export default function Page() {
       <div className="hero">
         <Intro label="About" title="I’m Dipendra Bhatta.">
           I’m a {me.role} based in Kathmandu, Nepal, with {me.years} of
-          experience. I studied engineering in India and completed my MBA in
-          Marketing at Tribhuvan University in {me.mba}.
+          experience. I earned a B.Tech in Computer Science Engineering in India
+          and completed my MBA in Marketing at Tribhuvan University in {me.mba}.
         </Intro>
         <Portrait />
       </div>
@@ -71,13 +71,25 @@ export default function Page() {
         <section>
           <h2>What have I learned from leading teams?</h2>
           <p>
-            I led a student magazine team at SOMTU and mentored entrepreneurship
-            students at SUMS Nepal. Both taught me to leave room in a brief for
-            someone else to improve the idea. I want to keep working with
-            international teams where I can stay close to both analysis and
-            production.
+            I led 24 volunteers across six departments at SOMTU’s video magazine
+            and mentored entrepreneurship students at SUMS Nepal. Both taught me
+            to leave room in a brief for someone else to improve the idea. I
+            want to keep working with international teams where I can stay close
+            to both analysis and production.
           </p>
           <Link href="/experience">Read my career timeline →</Link>
+        </section>
+        <section>
+          <h2>Which languages do I speak?</h2>
+          <p>
+            I speak English, Nepali and Hindi fluently. My Chinese proficiency
+            is HSK 2. Two fully funded scholarships took me to Beijing for
+            language study and Nanchang for a Chinese Bridge cultural immersion
+            program.
+          </p>
+          <Link href="/achievements">
+            View scholarships, awards and certifications →
+          </Link>
           <Actions />
         </section>
       </div>

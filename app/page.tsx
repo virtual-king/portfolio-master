@@ -39,10 +39,11 @@ export default function Home() {
             Dipendra Bhatta <span>— {me.role}</span>
           </h1>
           <p>
-            Combining marketing strategy, performance analytics, international
-            SEO, creative direction and technology to drive measurable business
-            growth. MBA in Marketing with a background in Computer Science
-            Engineering and experience across Nepal and international markets.
+            I work in international SEO, performance marketing and brand
+            activation. I use marketing analytics to decide where to invest,
+            what to publish and how to measure results. I’ve led creative teams
+            in Nepal and worked across five international search markets. I hold
+            an MBA in Marketing and a B.Tech in Computer Science Engineering.
           </p>
           <Actions home />
         </div>
@@ -58,14 +59,21 @@ export default function Home() {
       </div>
       <section>
         <Heading
-          title="Selected case studies"
+          title="Featured case studies"
           label="All projects"
           to="/projects"
         />
-        <Cards list={["zegal-seo", "bernhardt-college", "changan-deepal"]} />
+        <Cards
+          list={[
+            "zegal-seo",
+            "changan-deepal",
+            "bernhardt-college",
+            "lalpurja-nepal",
+          ]}
+        />
       </section>
       <section>
-        <Heading title="Core capabilities" label="All skills" to="/skills" />
+        <Heading title="Areas of Expertise" label="All skills" to="/skills" />
         <Skills limit={3} />
       </section>
       <section>
@@ -106,8 +114,9 @@ export default function Home() {
       <section>
         <h2>Professional opportunities</h2>
         <p>
-          I’m open to roles in Nepal, international remote work and selected
-          freelance projects.
+          I’m open to marketing roles in Nepal and remote positions with
+          international teams. I’d welcome a conversation about your search,
+          performance marketing or content priorities.
         </p>
         <Actions />
       </section>

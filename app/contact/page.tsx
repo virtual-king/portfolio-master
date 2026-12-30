@@ -4,15 +4,17 @@ import { identity as me } from "../portfolio";
 import { meta } from "../seo";
 export const metadata = meta(
   "/contact",
-  "Contact Dipendra for marketing roles & projects",
-  "Reach Dipendra Bhatta in Kathmandu by email, phone or LinkedIn for opportunities in Nepal, international remote roles and freelance work.",
+  "Contact Dipendra for marketing roles & collaborations",
+  "Reach Dipendra Bhatta in Kathmandu by email, phone or LinkedIn for opportunities in Nepal, international remote roles and professional collaborations.",
 );
 export default function Page() {
   return (
     <div className="wrap">
-      <Intro label="Contact" title="Work with me">
-        For a role or project, tell me about your team, what you want to achieve
-        and your timeline.
+      <Intro label="Contact" title="Career opportunities">
+        I welcome inquiries from recruiters, hiring managers and potential
+        collaborators. For an open role, please share the job description,
+        location or remote arrangements, and what you’d like the new hire to
+        accomplish.
       </Intro>
       <section className="contact">
         <div>
