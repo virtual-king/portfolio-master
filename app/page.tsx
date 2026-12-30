@@ -68,7 +68,7 @@ export default function Home() {
       </section>
       <section>
         <Heading title="Areas of Expertise" label="All skills" to="/skills" />
-        <Skills limit={3} />
+        <Skills compact />
       </section>
       <section>
         <Heading

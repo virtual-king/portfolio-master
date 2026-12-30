@@ -16,7 +16,7 @@ export const identity = {
 export const totals = { inquiries: "1,000+", backlinks: "6,730+" } as const;
 const recruitment = { leads: 172, hires: 100 };
 const conversion = ((100 * recruitment.hires) / recruitment.leads).toFixed(1);
-const hiringResult =
+export const hiringResult =
   recruitment.leads +
   " recruitment leads resulted in " +
   recruitment.hires +
@@ -153,7 +153,7 @@ export const studies = {
     industry: "Electric vehicles",
     period: "Jul – Sep 2025",
     role: "Marketing Intern · MAW Vriddhi Autocorp, Kathmandu",
-    logo: "changan.jpg",
+    logo: "deepal.jpg",
     overview:
       "I supported the S05 and S07 ICA launches and helped coordinate Flying Car promotions at the NADA Auto Show.",
     challenge:
@@ -289,7 +289,7 @@ export const studies = {
     industry: "Student media",
     period: "Dec 2024 – Present",
     role: "Coordinator & Advisor · Voluntary",
-    logo: "vmag2.jpg",
+    logo: "vmag.jpg",
     overview:
       "I brought the university video magazine back into production and moved into an advisory role in February 2026.",
     challenge:

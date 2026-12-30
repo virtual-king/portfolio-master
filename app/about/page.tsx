@@ -6,6 +6,7 @@ import {
   growth,
   number,
   admissions,
+  hiringResult,
 } from "../portfolio";
 import { meta, Schema, host, person } from "../seo";
 import Link from "next/link";
@@ -46,16 +47,24 @@ export default function Page() {
         <div className="profile-pair">
           <div>
             <p>
-              While studying Computer Science Engineering in Roorkee, India, I
-              managed social media for campus events. A guest appearance could
-              bring a surge of new followers. The harder question was what would
-              bring those people back the following week.
+              I got interested in marketing while studying computer science in
+              Roorkee. I was helping run the college’s social accounts, and
+              campus events gave me plenty to post about. What kept me
+              interested was trying to understand why students shared one post
+              and scrolled past another.
             </p>
             <p>
-              That question followed me into search marketing. My engineering
-              background helped me diagnose why a page loaded slowly. Studying
-              marketing helped me ask whether the page actually answered the
-              visitor’s question.
+              Search was where my two interests came together. I could trace a
+              slow page back to a technical problem. Figuring out why someone
+              left a perfectly fast page meant reading their search query again
+              and asking what they had expected to find.
+            </p>
+            <p>
+              That curiosity took me into an MBA in Marketing. Today, before I
+              choose a channel or write a brief, I ask what decision someone is
+              trying to make. On an admissions campaign, for example, I want to
+              know whether a student could find the right program and ask a
+              question after watching a video.
             </p>
             <Link href="/experience">Explore my career timeline →</Link>
           </div>
@@ -84,7 +93,7 @@ export default function Page() {
             <span className="label">International SEO</span>
             <h3>{growth(from, to)}% organic traffic growth</h3>
             <p>
-              I led technical audits and keyword research across{" "}
+              I worked on technical audits and keyword research across{" "}
               {markets.slice(0, -1).join(", ")} and {markets.at(-1)}. Monthly
               organic visitors grew from {number(from)} to {number(to)} during
               my time on the team.
@@ -95,23 +104,24 @@ export default function Page() {
             <span className="label">Performance marketing</span>
             <h3>What counts as a lead?</h3>
             <p>
-              My admissions campaign generated {admissions.total}. That figure
-              includes {admissions.form}. I reported calls separately because a
-              caller could also have submitted a form.
+              The admissions campaign I managed recorded {admissions.total}.
+              That figure includes {admissions.form}. I reported calls
+              separately because a caller could also have submitted a form.
             </p>
             <Link href="/projects/bernhardt-college">
               Review campaign costs →
             </Link>
           </article>
           <article>
-            <span className="label">Leadership</span>
-            <h3>24 volunteers across six departments</h3>
+            <span className="label">Recruitment marketing</span>
+            <h3>From inquiry to hire</h3>
             <p>
-              I led a student video magazine, from assigning stories to
-              reviewing edits. In February 2026, I handed daily production to
-              the next team and moved into an advisory role.
+              I tracked recruitment leads separately from property inquiries.{" "}
+              {hiringResult}
             </p>
-            <Link href="/projects/somtu-vmag">See the team’s work →</Link>
+            <Link href="/projects/lalpurja-nepal">
+              See recruitment results →
+            </Link>
           </article>
         </div>
       </section>
@@ -129,10 +139,11 @@ export default function Page() {
         <div>
           <h2>Teaching & writing</h2>
           <p>
-            I co-designed five entrepreneurship workshops with Nepali and Dutch
-            students and mentored 137+ students. I also write about how people
-            make buying decisions, how brands set prices and how marketers use
-            new creative tools.
+            I coordinated 24 student volunteers across six departments for a
+            video magazine. I also co-designed five entrepreneurship workshops
+            with Nepali and Dutch students and mentored 137+ students. I write
+            about how people make buying decisions, how brands set prices and
+            how marketers use new creative tools.
           </p>
           <Link href="/insights">Read my articles →</Link>
         </div>

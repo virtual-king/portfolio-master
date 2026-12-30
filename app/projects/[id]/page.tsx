@@ -13,8 +13,15 @@ import {
   growth,
   identity,
 } from "../../portfolio";
-import { Logo, Actions, Cards } from "@/components/Portfolio";
+import { Actions, Cards } from "@/components/Portfolio";
 import { TEAM_WORKS } from "../data";
+const photographs: Partial<Record<Id, string>> = {
+  "changan-deepal": "/images/projects/changan.jpg",
+  "bernhardt-college": "/images/projects/bernhardt.jpeg",
+};
+function banner(id: Id) {
+  return photographs[id] ?? "/images/experience/" + studies[id].logo;
+}
 type Props = { params: Promise<{ id: string }> };
 export function generateStaticParams() {
   return ids.map((id) => ({ id }));
@@ -30,7 +37,7 @@ export async function generateMetadata({ params }: Props) {
     "/projects/" + id,
     s.company + " · " + s.title,
     s.overview,
-    "/images/experience/" + s.logo,
+    banner(id),
   );
 }
 const evidence: Partial<Record<Id, string>> = {
@@ -129,7 +136,7 @@ export default async function Detail({ params }: Props) {
             description: s.overview,
             url: host + path,
             author: { "@id": person },
-            image: host + "/images/experience/" + s.logo,
+            image: host + banner(id),
           },
           {
             "@type": "BreadcrumbList",
@@ -146,8 +153,22 @@ export default async function Detail({ params }: Props) {
         <Link href="/">Home</Link> / <Link href="/projects">Case studies</Link>{" "}
         / {s.company}
       </nav>
-      <div className="intro">
-        <Logo id={id} />
+      <div className={photographs[id] ? "case-banner photo" : "case-banner"}>
+        <Image
+          src={banner(id)}
+          alt={
+            id === "changan-deepal"
+              ? "Changan Deepal electric vehicle"
+              : id === "bernhardt-college"
+                ? "Kathmandu BernHardt College campus"
+                : ""
+          }
+          fill
+          priority
+          sizes="(max-width:1280px) 90vw, 1160px"
+        />
+      </div>
+      <div className="intro case-intro">
         <h1>
           {s.company} <span>{s.title}</span>
         </h1>
