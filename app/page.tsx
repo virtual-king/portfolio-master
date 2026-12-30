@@ -1,3 +1,4 @@
+import Stats from "@/components/Stats";
 import {
   Actions,
   Portrait,
@@ -28,7 +29,7 @@ const stats = [
     "/projects/lalpurja-nepal",
   ],
   [totals.backlinks, "Zegal · backlinks acquired", "/projects/zegal-seo"],
-];
+] as const;
 export default function Home() {
   return (
     <div className="wrap">
@@ -36,7 +37,7 @@ export default function Home() {
         <div>
           <div className="label location">Kathmandu, Nepal</div>
           <h1>
-            Dipendra Bhatta <span>— {me.role}</span>
+            Dipendra Bhatta <span>{me.role}</span>
           </h1>
           <p>
             I work in international SEO, performance marketing and brand
@@ -49,14 +50,7 @@ export default function Home() {
         </div>
         <Portrait />
       </div>
-      <div className="stats">
-        {stats.map(([value, text, to]) => (
-          <Link href={to} key={text}>
-            <strong>{value}</strong>
-            {text}
-          </Link>
-        ))}
-      </div>
+      <Stats items={stats} />
       <section>
         <Heading
           title="Featured case studies"
@@ -112,7 +106,7 @@ export default function Home() {
         <Link href="/insights#markets">Read the field note →</Link>
       </section>
       <section>
-        <h2>Professional opportunities</h2>
+        <h2>Professional Opportunities</h2>
         <p>
           I’m open to marketing roles in Nepal and remote positions with
           international teams. I’d welcome a conversation about your search,

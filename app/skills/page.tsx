@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Intro, Skills, Actions } from "@/components/Portfolio";
 import { meta } from "../seo";
 export const metadata = meta(
@@ -5,6 +6,24 @@ export const metadata = meta(
   "Digital marketing skills & international SEO",
   "How Dipendra Bhatta applies analytics, international SEO, paid social, AI-assisted creative production and editorial leadership to real projects.",
 );
+const tools = [
+  ["Google Analytics 4", "/images/tools/analytics.google.com.svg"],
+  ["Google Search Console", "/images/tools/search.google.com.png"],
+  ["Ahrefs", "/images/tools/ahrefs.com.png"],
+  ["Semrush", "/images/tools/semrush.com.png"],
+  ["Screaming Frog", "/images/tools/screamingfrog.co.uk.png"],
+  ["PageSpeed Insights", "/images/tools/pagespeed.web.dev.png"],
+  ["Google Ads", "/images/tools/ads.google.com.png"],
+  ["Meta Ads Manager", "/images/tools/meta.com.png"],
+  ["HubSpot", "/images/tools/hubspot.com.png"],
+  ["Mailchimp", "/images/tools/mailchimp.com.png"],
+  ["Canva", "/images/tools/canva.com.png"],
+  ["WordPress", "/images/tools/wordpress.org.png"],
+  ["Vercel", "/images/tools/vercel.com.png"],
+  ["ChatGPT", "/images/tools/chatgpt.com.png"],
+  ["Excel", "/images/tools/excel.cloud.microsoft.png"],
+  ["Copilot", "/images/tools/copilot.microsoft.com.png"],
+];
 export default function Page() {
   return (
     <div className="wrap">
@@ -18,7 +37,17 @@ export default function Page() {
         <Skills />
       </section>
       <section>
-        <h2>Tools by task</h2>
+        <h2>Tools & platforms</h2>
+        <div className="tool-grid">
+          {tools.map(([name, src]) => (
+            <div className="tool" key={name}>
+              <span>
+                <Image alt="" src={src} width={32} height={32} unoptimized />
+              </span>
+              {name}
+            </div>
+          ))}
+        </div>
         <p>
           <b>Search and measurement</b> · I use Google Search Console and Google
           Analytics 4 to examine how visitors find a page and what they do next.

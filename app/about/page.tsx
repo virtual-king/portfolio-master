@@ -1,12 +1,22 @@
 import { Intro, Portrait, Actions } from "@/components/Portfolio";
-import { identity as me, markets, studies } from "../portfolio";
+import {
+  identity as me,
+  markets,
+  studies,
+  growth,
+  number,
+  admissions,
+} from "../portfolio";
 import { meta, Schema, host, person } from "../seo";
 import Link from "next/link";
+
 export const metadata = meta(
   "/about",
   "Professional background & approach",
-  "Meet Dipendra Bhatta, a computer science engineer and marketing MBA working across search, creative production and performance marketing in Nepal.",
+  "How Dipendra Bhatta combines engineering and marketing, with results from international search, admissions campaigns and student leadership.",
 );
+const [, from, to] = studies["zegal-seo"].comparisons[0];
+
 export default function Page() {
   return (
     <div className="wrap">
@@ -20,79 +30,113 @@ export default function Page() {
         ]}
       />
       <div className="hero">
-        <Intro label="About" title="I’m Dipendra Bhatta.">
-          I’m a {me.role} based in Kathmandu, Nepal, with {me.years} of
-          experience. I earned a B.Tech in Computer Science Engineering in India
-          and completed my MBA in Marketing at Tribhuvan University in {me.mba}.
-        </Intro>
+        <div>
+          <Intro label="About" title="I’m Dipendra Bhatta.">
+            I’m a {me.role} based in Kathmandu, Nepal. Over {me.years} in
+            marketing, I’ve worked on international search, paid campaigns and
+            creative production. I’m especially interested in what happens
+            between someone finding a page and deciding to act.
+          </Intro>
+          <Actions />
+        </div>
         <Portrait />
       </div>
-      <div className="prose">
-        <section>
-          <h2>How did I move from engineering to marketing?</h2>
+      <section>
+        <h2>From engineering to marketing</h2>
+        <div className="profile-pair">
+          <div>
+            <p>
+              While studying Computer Science Engineering in Roorkee, India, I
+              managed social media for campus events. A guest appearance could
+              bring a surge of new followers. The harder question was what would
+              bring those people back the following week.
+            </p>
+            <p>
+              That question followed me into search marketing. My engineering
+              background helped me diagnose why a page loaded slowly. Studying
+              marketing helped me ask whether the page actually answered the
+              visitor’s question.
+            </p>
+            <Link href="/experience">Explore my career timeline →</Link>
+          </div>
+          <aside className="profile-panel">
+            <h3>Education & languages</h3>
+            <p>
+              <b>MBA in Marketing</b>
+              <br />
+              Tribhuvan University, Kathmandu · {me.mba}
+            </p>
+            <p>
+              <b>B.Tech in Computer Science Engineering</b>
+              <br />
+              College of Engineering Roorkee, India · 2022
+            </p>
+            <p>
+              Fluent in English, Nepali and Hindi. Chinese proficiency at HSK 2.
+            </p>
+          </aside>
+        </div>
+      </section>
+      <section>
+        <h2>How I measure my work</h2>
+        <div className="columns profile-proof">
+          <article>
+            <span className="label">International SEO</span>
+            <h3>{growth(from, to)}% organic traffic growth</h3>
+            <p>
+              I led technical audits and keyword research across{" "}
+              {markets.slice(0, -1).join(", ")} and {markets.at(-1)}. Monthly
+              organic visitors grew from {number(from)} to {number(to)} during
+              my time on the team.
+            </p>
+            <Link href="/projects/zegal-seo">Compare search results →</Link>
+          </article>
+          <article>
+            <span className="label">Performance marketing</span>
+            <h3>What counts as a lead?</h3>
+            <p>
+              My admissions campaign generated {admissions.total}. That figure
+              includes {admissions.form}. I reported calls separately because a
+              caller could also have submitted a form.
+            </p>
+            <Link href="/projects/bernhardt-college">
+              Review campaign costs →
+            </Link>
+          </article>
+          <article>
+            <span className="label">Leadership</span>
+            <h3>24 volunteers across six departments</h3>
+            <p>
+              I led a student video magazine, from assigning stories to
+              reviewing edits. In February 2026, I handed daily production to
+              the next team and moved into an advisory role.
+            </p>
+            <Link href="/projects/somtu-vmag">See the team’s work →</Link>
+          </article>
+        </div>
+      </section>
+      <section className="profile-pair">
+        <div>
+          <h2>Recognition & study abroad</h2>
           <p>
-            While studying Computer Science Engineering at the College of
-            Engineering Roorkee, I managed social channels around campus events.
-            I could see when a post picked up followers. I wanted to understand
-            what made someone come back after the event.
+            I received an NPR 900,000 entrepreneurship grant and two fully
+            funded scholarships in China. I spent four weeks studying in Beijing
+            and ten days in Nanchang on a Chinese Bridge cultural immersion
+            program that included a CCTV feature.
           </p>
+          <Link href="/achievements">Awards and certifications →</Link>
+        </div>
+        <div>
+          <h2>Teaching & writing</h2>
           <p>
-            In technical SEO I could use both parts of that experience. I could
-            inspect what prevented a page from loading well and study what
-            prompted someone to search for it.
+            I co-designed five entrepreneurship workshops with Nepali and Dutch
+            students and mentored 137+ students. I also write about how people
+            make buying decisions, how brands set prices and how marketers use
+            new creative tools.
           </p>
-        </section>
-        <section>
-          <h2>Where have I worked?</h2>
-          <p>
-            At Zegal I worked remotely with international colleagues across five
-            search markets — {markets.join(", ")}. The same phrase can carry
-            different legal implications from one market to another. That
-            changed how I brief writers.
-          </p>
-          <Link href="/projects/zegal-seo">
-            Explore international SEO results →
-          </Link>
-        </section>
-        <section>
-          <h2>How do I combine data and creative work?</h2>
-          <p>
-            At BernHardt, reviewing views by format helped me decide where to
-            put production time. At Deepal, I had to turn research about flying
-            cars into something a visitor could understand in a few minutes at
-            an auto show.
-          </p>
-          <p>
-            My starting point is the decision someone needs to make. Then I
-            choose a measure that reflects it. For Lalpurja, one useful outcome
-            was {studies["lalpurja-nepal"].results[0]}.
-          </p>
-        </section>
-        <section>
-          <h2>What have I learned from leading teams?</h2>
-          <p>
-            I led 24 volunteers across six departments at SOMTU’s video magazine
-            and mentored entrepreneurship students at SUMS Nepal. Both taught me
-            to leave room in a brief for someone else to improve the idea. I
-            want to keep working with international teams where I can stay close
-            to both analysis and production.
-          </p>
-          <Link href="/experience">Read my career timeline →</Link>
-        </section>
-        <section>
-          <h2>Which languages do I speak?</h2>
-          <p>
-            I speak English, Nepali and Hindi fluently. My Chinese proficiency
-            is HSK 2. Two fully funded scholarships took me to Beijing for
-            language study and Nanchang for a Chinese Bridge cultural immersion
-            program.
-          </p>
-          <Link href="/achievements">
-            View scholarships, awards and certifications →
-          </Link>
-          <Actions />
-        </section>
-      </div>
+          <Link href="/insights">Read my articles →</Link>
+        </div>
+      </section>
     </div>
   );
 }

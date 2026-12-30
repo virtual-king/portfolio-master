@@ -46,7 +46,7 @@ export function Portrait() {
         width={1280}
         height={1254}
         priority
-        sizes="(max-width:700px) 280px, 530px"
+        sizes="(max-width: 740px) 65vw, (max-width: 1280px) 40vw, 480px"
         alt="Dipendra Bhatta in a black suit"
       />
     </div>
@@ -86,9 +86,12 @@ export function Cards({ list }: { list: Id[] }) {
 }
 export function Skills({ limit = 9 }) {
   return (
-    <div className="columns">
-      {capabilities.slice(0, limit).map(([name, text, id]) => (
+    <div className="columns expertise">
+      {capabilities.slice(0, limit).map(([name, text, id], index) => (
         <article key={name}>
+          <span className="expert-index" aria-hidden="true">
+            {String(index + 1).padStart(2, "0")}
+          </span>
           <h3>{name}</h3>
           <p>{text}</p>
           <Link href={"/projects/" + id}>{studies[id].company} →</Link>
