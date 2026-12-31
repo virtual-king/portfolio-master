@@ -17,7 +17,7 @@ export default function Navbar({ routes }: { routes: Record<string, string> }) {
     >
       <div className="wrap bar">
         <Link className="brand" href="/" onClick={() => set(false)}>
-          <span>DB</span>Dipendra Bhatta
+          Dipendra Bhatta
         </Link>
         <button
           ref={ref}

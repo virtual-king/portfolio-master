@@ -9,7 +9,7 @@ export const metadata = meta(
 );
 export default function Page() {
   return (
-    <div className="wrap prose">
+    <div className="wrap prose recognition">
       <Intro label="Recognition" title="Awards & scholarships">
         My work in entrepreneurship and student media earned recognition in
         Nepal. Two fully funded scholarships also took me to China.
